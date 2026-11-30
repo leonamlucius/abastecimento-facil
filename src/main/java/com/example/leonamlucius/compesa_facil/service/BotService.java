@@ -179,7 +179,8 @@ public class BotService {
                 }
 
             } catch (Exception e) {
-                sendMessage(chatId, "Ocorreu um erro:");
+                sendMessage(chatId, "Ocorreu um erro: " + e.getMessage());
+                sendButtons(chatId);
                 logger.error("Erro ao processar mensagem do chat " + chatId, e);
             }
 

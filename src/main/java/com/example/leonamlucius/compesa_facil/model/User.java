@@ -1,4 +1,4 @@
-package com.example.leonamlucius.compesa_facil.models;
+package com.example.leonamlucius.compesa_facil.model;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;

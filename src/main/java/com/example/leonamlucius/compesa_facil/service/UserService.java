@@ -4,10 +4,10 @@ import org.springframework.stereotype.Service;
 import java.util.List;
 import java.util.Date;
 import com.example.leonamlucius.compesa_facil.dto.UserResponse;
+import com.example.leonamlucius.compesa_facil.model.User;
 
 import lombok.RequiredArgsConstructor;
 import com.example.leonamlucius.compesa_facil.repository.UserRepository;
-import com.example.leonamlucius.compesa_facil.models.User;
 import com.example.leonamlucius.compesa_facil.dto.UserRequest;
 
 @Service

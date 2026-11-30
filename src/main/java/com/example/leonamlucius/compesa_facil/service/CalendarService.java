@@ -39,13 +39,17 @@ public class CalendarService {
 
             Locator calendar = page.locator(".user").first();
             calendar.waitFor(new Locator.WaitForOptions().setState(WaitForSelectorState.VISIBLE));
+
             byte[] screenshot = calendar.screenshot(
                     new Locator.ScreenshotOptions().setType(ScreenshotType.PNG));
             return new CalendarResponse(
                     screenshot,
                     searchTerm,
                     Calendar.getInstance().getTime());
+        } catch (Exception e) {
+            throw new RuntimeException("Erro ao capturar o calendário");
         }
+
     }
 
     @PreDestroy
