@@ -24,7 +24,7 @@ public class User {
     @Column(nullable = false)
     private Long chatId;
 
-    private String andress;
+    private String address;
 
     @Column(nullable = false)
     private Date createdAt;

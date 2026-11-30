@@ -93,11 +93,11 @@ public class BotService {
                             }
 
                             logger.info("Consultando rua do endereço cadastrado para o chat " + chatId
-                                    + ": " + user.andress());
+                                    + ": " + user.address());
 
-                            sendMessage(chatId, "Consultando calendário para " + user.andress() + "...");
+                            sendMessage(chatId, "Consultando calendário para " + user.address() + "...");
                             CalendarResponse calendarResponse = calendarioService
-                                    .takeScreenshot(user.andress());
+                                    .takeScreenshot(user.address());
 
                             byte[] calendarImage = calendarResponse.screenshot();
                             sendImage(chatId, "Aqui está o seu calendário:", calendarImage);

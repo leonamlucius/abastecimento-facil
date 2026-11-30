@@ -17,7 +17,7 @@ public class UserService {
     private final UserRepository userRepository;
 
     public int createUser(UserRequest userRequest) {
-        return userRepository.createUser(userRequest.chatId(), userRequest.andress(), new Date());
+        return userRepository.createUser(userRequest.chatId(), userRequest.address(), new Date());
     }
 
     public List<UserResponse> getAllUsers() {

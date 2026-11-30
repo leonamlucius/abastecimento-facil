@@ -17,9 +17,9 @@ public interface UserRepository extends JpaRepository<User, Integer> {
         @Modifying
         @Transactional
         @Query("""
-                        INSERT INTO User (chatId, andress, createdAt) VALUES (:chatId, :andress, :createdAt)
+                        INSERT INTO User (chatId, address, createdAt) VALUES (:chatId, :address, :createdAt)
                         """)
-        int createUser(@Param("chatId") Long chatId, @Param("andress") String andress,
+        int createUser(@Param("chatId") Long chatId, @Param("address") String address,
                         @Param("createdAt") Date createdAt);
 
         @Query("""
