@@ -4,8 +4,10 @@ import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.transaction.annotation.Transactional;
 import java.util.Date;
 import java.util.List;
-import com.example.leonamlucius.compesa_facil.models.User;
+
 import com.example.leonamlucius.compesa_facil.dto.UserResponse;
+import com.example.leonamlucius.compesa_facil.model.User;
+
 import org.springframework.data.jpa.repository.Modifying;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
