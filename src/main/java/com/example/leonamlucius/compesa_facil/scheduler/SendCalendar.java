@@ -28,7 +28,7 @@ public class SendCalendar {
 
         for (UserResponse user : users) {
 
-            CalendarResponse calendarResponse = calendarService.takeScreenshot(user.andress());
+            CalendarResponse calendarResponse = calendarService.takeScreenshot(user.address());
             botService.sendImage(user.chatId(), "Aqui está o seu calendário do mês!", calendarResponse.screenshot());
         }
 

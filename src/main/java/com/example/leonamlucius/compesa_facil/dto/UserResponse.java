@@ -5,7 +5,7 @@ import java.util.Date;
 public record UserResponse(
 
         Long chatId,
-        String andress,
+        String address,
         Date createdAt
 
 ) {
